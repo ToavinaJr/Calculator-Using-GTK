@@ -1,0 +1,96 @@
+window {
+    background: #2c3e50;
+}
+
+entry {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ecf0f1;
+    background: #34495e;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Boutons de chiffres */
+button.digit {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #3498db, #2980b9);
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+button.digit:hover {
+    background: linear-gradient(to bottom, #5dade2, #2e86c1);
+}
+
+/* Boutons opérateurs */
+button.operator {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #e67e22, #d35400);
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+button.operator:hover {
+    background: linear-gradient(to bottom, #f39c12, #e67e22);
+}
+
+/* Parenthèses */
+button.parenthesis {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #8e44ad, #71368a);
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+button.parenthesis:hover {
+    background: linear-gradient(to bottom, #9b59b6, #8e44ad);
+}
+
+/* Boutons spéciaux (C, =) */
+button.special {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #27ae60, #1e8449);
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+button.special:hover {
+    background: linear-gradient(to bottom, #2ecc71, #27ae60);
+}
+
+/* Bouton DEL */
+button.delete {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #c0392b, #922b21);
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+button.delete:hover {
+    background: linear-gradient(to bottom, #e74c3c, #c0392b);
+}
+
+/* Bouton point décimal */      
+button.decimal {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #16a085, #138d75);
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+button.decimal:hover {
+    background: linear-gradient(to bottom, #1abc9c, #16a085);
+}
